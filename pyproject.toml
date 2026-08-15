@@ -1,0 +1,25 @@
+[project]
+name = "md-link-checker"
+version = "0.1.0"
+description = "Scans a Markdown directory tree and reports broken links"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "requests-mock>=1.11",
+]
+
+[project.scripts]
+md-link-checker = "md_link_checker.cli:cli_main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["md_link_checker*"]
