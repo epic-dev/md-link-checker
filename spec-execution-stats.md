@@ -49,6 +49,8 @@ Usage by model:
 
 ```
 
+Bugs count: 1
+
 ## Cahnge request 3 stats
 
 #### Prompt
@@ -68,3 +70,5 @@ Usage by model:
      claude-sonnet-5:  1.6k input, 39.1k output, 4.6m cache read, 350.5k cache write ($3.79)
 
 ```
+
+Bugs count: 0
